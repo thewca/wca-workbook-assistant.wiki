@@ -1,5 +1,5 @@
 1. Bump the version number in [build.properties](https://github.com/thewca/wca-workbook-assistant/blob/master/build.properties).
-2. Build the jar file: `ant package` (builds into the `target` directory).*
+2. Build the jar file: `ant package`* (builds into the `target` directory).
 3. Create a release on GitHub: https://github.com/thewca/wca-workbook-assistant/releases/new.
 4. Update worldcubeassociation.org:
   * [wca-workbook-assistant-*.jar](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/public/files/).
